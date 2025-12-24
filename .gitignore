@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables (Critical for Security)
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Project Specific (RAG & Data)
+# Retrieveal Augmented Generation database files
+db/
+*.db
+chroma_db_data/
+
+# Data files (Sensitive or Large)
+data/
+*.pdf
+*.txt
+*.csv
+
+# Logs
+*.log

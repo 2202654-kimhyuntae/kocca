@@ -1,0 +1,12 @@
+{
+    "name": "kocca-presentation",
+    "version": "1.0.0",
+    "description": "Local-First Enterprise Doc-Informer Presentation",
+    "scripts": {
+        "build:presentation": "marp doc/presentation.md -o docs/index.html --html",
+        "serve": "marp -s doc/presentation.md"
+    },
+    "devDependencies": {
+        "@marp-team/marp-cli": "^3.4.0"
+    }
+}
